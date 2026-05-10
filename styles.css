@@ -1,0 +1,246 @@
+    html{
+      scroll-behavior: smooth;
+     }
+     body{
+      background-color: rgb(92, 218, 218);
+     }
+
+     
+      h1 {
+        background-color: rgb(231, 231, 234);
+        color: rgb(15, 204, 18);
+        border: 3px solid black;
+        outline: 2px solid yellow;
+        border-radius: 15px;
+        text-align: center;
+      
+      }.header{
+        background-color:rgb(255, 255, 255);
+        padding:20px;
+
+      }#icon-i{
+        font-size: 20px;
+      }
+      .mijn-logo{
+        margin-top: 20px;
+        margin-right: 35px;
+        font-size: 40px;
+    
+      }
+      .nav{
+        display: inline;
+      }.header-link-2{
+        font-size: 15px;
+        border: 1px solid rgb(17, 17, 18);
+        border-radius: 10px;
+        padding: 1px;
+      }
+      .header-link{
+        margin-right: 30px;
+        text-decoration: none;
+        color: rgb(8, 8, 8);
+        font-size: 20px;
+        border:2px solid black;
+        outline: 2px dotted rgb(5, 209, 245);
+        background-color: rgb(164, 220, 235);
+        border-radius: 10px;
+        
+
+
+
+      
+
+
+
+
+
+      }
+      span{
+        color: rgb(253, 10, 10);
+      }#d2{
+        color: rgb(231, 8, 30);
+        background-color: rgb(228, 234, 236);
+        border: 3px solid rgb(0, 21, 255);
+        outline: 2px solid black;
+        border-radius: 10px;
+        padding: 3px;
+        font-size: 35px;
+        
+        
+      }
+      #d1 {
+        color: rgb(10, 10, 230);
+        background-color: rgb(213, 216, 11);
+        border: 2px solid black;
+        outline: 1px solid yellow;
+        border-radius: 10px;
+        text-align: center;
+      }
+      P {
+        font-size: 20px;
+        color: rgb(3, 3, 3);
+      }.a-link{
+        text-decoration: none;
+        font-size: 30px;
+        color: rgb(225, 9, 9);
+        display: inline-table;
+        border: 3px solid rgb(26, 13, 216);
+        outline: 2px solid rgb(7, 7, 7);
+        background-color: rgb(201, 236, 4);
+        border-radius: 25px;
+        padding:5px;
+        margin-bottom: 30px;
+        
+ 
+      }.item{
+        color: rgb(34, 227, 5);
+        font-size: 30px;
+        text-decoration: none;
+        text-align: center;
+        margin-right: 40px;
+        margin-bottom: 20px;
+        background-color: rgb(240, 237, 237);
+        border: 3px dotted black;
+        outline: 2px solid yellow;
+        border-radius: 10px;
+
+      }
+      
+         a:hover{
+        text-decoration: underline rgb(38, 5, 228);
+        background-color: rgb(10, 10, 11);
+        color: rgb(43, 9, 215);
+        border-radius:1px;
+
+
+
+      }table,th,td{
+        border:3px solid rgb(109, 114, 114);
+      }table{
+        border-collapse: collapse;
+        width:50%;
+
+      }th,td{
+        padding: 10px;
+        text-align: center;
+    }.back-to-top{
+      display: block;
+      margin-bottom: 200px;
+      font-size: 40px;
+      background-color: white;
+    }b{
+      background-color: aliceblue;
+      border: 3px solid black;
+      outline: 2px solid blue;
+    }
+
+    /* style.form  */
+    *{
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    .body-form{
+      background: url(https://perfectwikiforteams.com/_next/image/?url=https:%2F%2Fstorage.googleapis.com%2Fperfectwiki-meta%2Fbackgrounds%2Fwinter-wonderland.png&w=1920&q=75);
+      background-size: 100%;
+      display: flex;
+      font-family: sans-serif;
+      
+    }input, textarea, select, button{
+      font-size: 12px;
+
+      /* stert form style */
+    }#form-container{
+      background:;
+      width: 500px;
+      margin:32px auto ;
+      border-radius: 16px;
+      padding: 20px 28px;
+      box-shadow: 0 15px 30px black;
+
+
+    
+    }
+    #form-container .form-title{
+      text-align: center;
+      margin-bottom: 19px;
+
+    }
+    #form-container label{
+      display: block;
+      margin-bottom: 6px;
+      font-weight: bold;
+      color: #f8faf9;
+    }
+    /* inout style  */
+    #form-container input, textarea, select{
+      width: 100%;
+      padding: 10px 10px;
+      border-radius: 8px;
+      border: 1px solid rgb(199, 199, 210);
+      margin-bottom: 16px;
+      outline: none;
+      box-sizing: border-box;
+    }#form-container input, textarea{
+      resize: none;
+      
+
+    }#form-container input, textarea, select{
+      background: #faeaea;
+    }
+    #form-container input:focus{
+      border: 2px solid rgb(210, 202, 245);
+
+    }
+    /* change coler of placeholder inputs  */
+    #form-container input::placeholder{
+      color: rgb(101, 109, 113);
+    }
+    /* Radio button styles  */
+    #form-container .radio-group{
+      color:rgb(241, 238, 238);
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+    #form-container .radio-group label{
+      color:#f8f9fa ;
+    }
+    /* register button styles  */
+    #form-container .register-btn{
+      background: #6366f1;
+      color: white;
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: all;
+      margin-top: 10px;
+    }
+    #form-container .register-btn:hover{
+      background: #405c95;
+    }
+
+
+
+
+    .link-index-html{
+      color: rgb(5, 145, 158);
+      font-size: 20px;
+      margin-bottom: 10px;
+      border-radius: 10px;
+      padding: 2px;
+      border:1px solid #fafafd;
+      background: rgb(247, 230, 230);
+    }
+
+
+    
+  
+
+
+      
+    </style>

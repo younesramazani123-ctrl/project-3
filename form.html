@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./styles.css">
+    <title>Form practice</title>
+</head>
+<body class="body-form">
+    <div id="form-container">
+        <h2 class="form-title">Signup Form</h2>
+        <form action="#">
+            <label for="naam ">Naame en voornaam</label>
+            <input type="text" name="naam en voornaam" id="naam" placeholder="pov.Younes Ramazani"/>
+
+            <label for="Email ">Email</label>
+            <input type="email" name="Email" id="Email" placeholder="pov.younes.ramazani@gmail.com"/>
+
+            <label for="password">Password</label>
+            <input type="password" name="password" id="Password" placeholder="vul je wachtwoord in"/>
+
+            <label for="bio">Over jouw</label>
+            <textarea name="bio" id="bio" placeholder="vertel over je zelf" rows="3" ></textarea>
+
+            <label for="land">Land</label>
+            <select name="land" id="land">
+                <option value="" disabled selected>Kiez je land</option>
+            <option value="Afghanistan" >Afghanistan</option>
+            <option value="Iran">Iran</option>
+            <option value="Belgie">Belgie</option>
+            <option value="Pakistan">Pakistan</option>
+            </select>
+
+            <label >Gender</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender"value="male">Male</label>
+                <label><input type="radio" name="gender"value="female">Femal</label>
+                <label><input type="radio" name="gender"value="other">Other</label>
+            </div>
+            <a href="./index 3.html" class="link-index-html">Ga naar deze site</a>
+
+            <button type="submit" class="register-btn">Register</button>
+
+        
+
+        </form>
+    </div>
+
+</body>
+</html>

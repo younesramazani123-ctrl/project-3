@@ -1,0 +1,148 @@
+*{
+    margin: 0px;
+    padding:0px;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    background-color: darkslateblue;
+
+
+}ul{
+    list-style-type:none;
+    padding: 0px;
+}a{
+    text-decoration: none;
+    color: black;
+    /* logo  */
+}#header .logo-link{
+    line-height:opx;
+
+}
+/* header  */
+#header{
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius:50px;
+    margin:15px;
+    padding: 10px 20px;
+
+
+}
+/* logo  */
+
+#header .logo-link .logo-img{
+    width: 50px;
+
+}
+
+/* header list  */
+
+#header .navbar-list{
+    display: flex;
+    gap: 35px;
+
+
+}
+/* contact link  */
+#header .header-contact-link{
+    background-color: darkslateblue;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 10px;
+
+}#header .header-contact-link .contact-icon{ 
+    margin-right:5px;
+
+}img{
+    width: 100%;
+
+}
+/* products list styles  */
+
+.menu-list {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    flex-wrap: wrap ;
+    margin: 88px 40px;
+
+}
+.menu-list .menu-item {
+    background-color: #ffffff2c;
+    border-radius: 18px;
+    width: 29%;
+    color: white;
+    padding: 20px 20px 20px 20px;
+
+}
+.menu-list .menu-item .menu-img {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    margin: 0px auto;
+    display: block;
+}
+.menu-list .menu-item .menu-title {
+    border-top: 1px solid white;
+    padding: 15px;
+    margin-bottom: 10px;
+
+}
+.menu-list .menu-item .menu-info-box{
+    display: flex;
+    justify-content: space-between;
+}
+.menu-list .menu-item .menu-info-box .order-link{
+    background-color: white;
+    color: black;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+/* footer style  */
+#footer {
+    background-color: white;
+    padding: 20px;
+    padding-top: 40px ;
+
+}
+#footer .footer-info-box{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+
+
+}
+#footer .footer-info-box .footer-section{
+    width: 50%;
+}
+#footer .footer-info-box .footer-section .footer-title {
+    margin-bottom: 10px;
+
+}
+#footer .footer-info-box .footer-section .footer-text {
+    line-height: 35px ;
+}
+#footer .footer-info-box .footer-section .footer-link{
+    margin-bottom: 10px;
+
+}
+/* copy right text  */
+#footer .footer-copyright {
+    text-align: center;
+    margin-top: 40px;
+
+}
+#footer .go-top-link {
+    background-color: darkslateblue;
+    color: white;
+    padding: 10px 18px ;
+    border-radius: 10px;
+}
+
+
+
+

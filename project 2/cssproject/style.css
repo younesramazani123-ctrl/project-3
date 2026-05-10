@@ -1,0 +1,46 @@
+body{
+    margin: 0;
+    background: url(https://wallpaperaccess.com/full/1567665.png);
+}.header{
+    background-color: white;
+}
+.nav{
+    width: 100px;
+    display: flex;
+    
+}
+.section{
+display: flex;
+justify-content: flex-start;
+align-items: center;
+gap: 20px;
+padding-right: 20px;
+}
+.text{
+    width: 400px;
+    font-size: 20px;
+    color: rgb(7, 158, 203);
+    margin-left: 30px;
+    border-bottom: 2px solid red;
+    
+
+}
+span{
+    font-size: 30px;
+    color: red;
+    border-bottom: 2px dotted red;
+    margin-bottom: 10px;
+}
+.image img {
+    width: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 30px;
+
+}
+.image2{
+    width: 600px;
+    border-radius: 20px;
+    
+}
+    
